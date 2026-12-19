@@ -2,6 +2,8 @@
 
 一个《鸣潮》声骸强化模拟插件。
 
+本插件可独立运行。如需复用鸣潮插件的字体和图片资源，请在核心插件目录依次执行 `git clone https://github.com/Loping151/core_kuro.git` 和 `git clone https://github.com/Loping151/XutheringWavesUID.git`，已安装的仓库跳过，完成后重启核心。
+
 基于 GSCore
 
 Bot: 小维
